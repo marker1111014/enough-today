@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">定額與完工日報</string>
+    <string name="widget_description">在桌面查看限制清單（上限 10 項）與今日已完工累積，直接打勾完成。</string>
+    <string name="notification_channel_quick_name">常駐快速記完工</string>
+    <string name="notification_channel_quick_desc">從通知列直接輸入剛剛完成的小事，不必打開 App</string>
+    <string name="notification_channel_boundary_name">工作時間界線提醒</string>
+    <string name="notification_channel_boundary_desc">抵達每日預定下班時間時，溫和提醒結束今天的工作</string>
+</resources>

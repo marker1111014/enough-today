@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist ledger notebook card -->
+    <path
+        android:fillColor="#1C1B18"
+        android:pathData="M34,26h40c3.31,0 6,2.69 6,6v44c0,3.31 -2.69,6 -6,6H34c-3.31,0 -6,-2.69 -6,-6V32C28,28.69 30.69,26 34,26z" />
+    <!-- Top cap line -->
+    <path
+        android:fillColor="#EFECE4"
+        android:pathData="M37,38h34v4H37z" />
+    <!-- Done checkmark -->
+    <path
+        android:strokeColor="#F6F4EE"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M42,58 l8,8 l16,-16" />
+</vector>
